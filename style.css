@@ -1,0 +1,31 @@
+hr {
+    border-top: 5px solid #000000;
+}
+
+section {
+    min-height: 450px;
+    padding-top: 5rem
+}
+
+.portfolio {
+    background-color: #f8f9fa;
+}
+
+.row {
+    margin-bottom: 20px;
+}
+
+.contact {
+    background-color: white;
+}
+
+footer {
+    margin-top: -5px;
+}
+
+footer svg {
+    display: block;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
